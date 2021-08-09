@@ -1,1 +1,0 @@
-Cont. lateral 2
