@@ -1,11 +1,8 @@
 Welcome to the mongodb wiki!
 
-asdasdas
+Manejo de Mongodb
 
+Tips de Python
 
-asd
-
-asdas
-
-asdasdas
+Tips de JSON
 
