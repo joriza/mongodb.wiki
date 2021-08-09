@@ -6,4 +6,4 @@ Tips de Python
 
 Tips de JSON
 
-Tips de Linux
+[Tips de Linux](https://github.com/joriza/mongodb/wiki/Tips-de-Linux)
