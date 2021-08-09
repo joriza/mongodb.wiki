@@ -1,4 +1,6 @@
-Welcome to the mongodb wiki!
+# Welcome to the mongodb wiki!
+***
+
 
 [Manejo de Mongodb](https://github.com/joriza/mongodb/wiki/Mongodb)
 
